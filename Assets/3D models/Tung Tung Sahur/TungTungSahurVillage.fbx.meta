@@ -1,0 +1,297 @@
+fileFormatVersion: 2
+guid: e7d71adfa13c154449ac0798c7822d32
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Carrot
+    second: {fileID: 2100000, guid: f6f3a142a6ce2a840a2fc11ee80211e2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Cart
+    second: {fileID: 2100000, guid: 68b7b6770f579554889015a6c6ece9d5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: FarmHouseMain
+    second: {fileID: 2100000, guid: 918e5f82de4ce6742a9b965d5d44d82e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: FarmToolsMetal
+    second: {fileID: 2100000, guid: 1449097d9eea9334d9a912cfd10ab501, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: FarmToolsWood
+    second: {fileID: 2100000, guid: b2519f4bdae6143498b236b199b96d84, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: FarmToolsWood1
+    second: {fileID: 2100000, guid: cdf82e8e0912e9d4c90b6ba78141ab04, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: FarmhouseGlass
+    second: {fileID: 2100000, guid: 99d77ed7cb2409d439e8d80d6ab10f55, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: FarmhouseRoof
+    second: {fileID: 2100000, guid: 98645897426db92499f6ffd72b19b106, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Fence
+    second: {fileID: 2100000, guid: 466173dc602c5fd4e879b145a2e36b94, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Ground
+    second: {fileID: 2100000, guid: 39e299610d7a04e4e80ec0781098c911, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: HayBale
+    second: {fileID: 2100000, guid: 02714a988ef75544481856186ea7a66b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: HousesAndProps
+    second: {fileID: 2100000, guid: 8b72354258e8c2a478d648c66c2959c5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: LampEmit
+    second: {fileID: 2100000, guid: 55cf96c69bfe4c54e835cda265361e8f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Radish
+    second: {fileID: 2100000, guid: 6ef69f16538a02a45bd201d99acd1010, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Wall
+    second: {fileID: 2100000, guid: 130910ece7905594aba684f2cf6f0184, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Windmill1
+    second: {fileID: 2100000, guid: 1a13bbf24e1a5e24aaca284da677a9b4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Windmill2
+    second: {fileID: 2100000, guid: 889c345c83b8abf4fabc8e31c97c63cd, type: 2}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: CarrotDiffuse
+    second: {fileID: 2800000, guid: 22972770d33c535498df3548a54f08f7, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: CarrotNormal
+    second: {fileID: 2800000, guid: 98c8d60b3c14b3b4bbff003c7b3beede, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: CarrotRoughness
+    second: {fileID: 2800000, guid: 9b0d69ea1b77c82478febc19d7cf738d, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: FarmHouseBaked Color
+    second: {fileID: 2800000, guid: 4865e3e4490136248997ae0f6f5621ac, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: FarmHouseBaked Roughness
+    second: {fileID: 2800000, guid: 8f388cbda5f8d2740af46eb35daba93e, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: FenceDiffused
+    second: {fileID: 2800000, guid: 14879225b7b24e84f91fd7b409820f92, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: FenceMetalness
+    second: {fileID: 2800000, guid: 2409702c0ab3a5e4985b8e79ea774b08, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: FenceRoughness
+    second: {fileID: 2800000, guid: f4f45056e8ad8934bb78a5441ad9a844, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: GroundBaked BaseColor
+    second: {fileID: 2800000, guid: 7fe82649756c0a84c91af1da6ca220d2, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: GroundBaked Normal
+    second: {fileID: 2800000, guid: e760e9f6b1e842e4eb1cfa0d71983605, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: HouseBaked Color
+    second: {fileID: 2800000, guid: e597cb3878d304b47804e60d38b9d917, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: HouseBaked ColorNormal
+    second: {fileID: 2800000, guid: 1ac3e9c214eff4c4cb31a8e9fbc0fd5c, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: HouseBakedEmmision
+    second: {fileID: 2800000, guid: cf4a6f0d7d3c6e540884e417d0e5b4af, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: RadishDiffuse
+    second: {fileID: 2800000, guid: c2570bb95eec0d048b428f1b03e33f5a, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: RadishNormal
+    second: {fileID: 2800000, guid: fdd44ffd75d301840b16b91f1c99646a, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: RadishRoughness
+    second: {fileID: 2800000, guid: 7e540c775a9d2064283e873702957ce0, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: StylizeWoodPlanks4k_diffuseOriginal
+    second: {fileID: 2800000, guid: 40dec8883a8a4154aba2be6f958d0643, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: StylizeWoodPlanks4k_normal
+    second: {fileID: 2800000, guid: 08c56bbc648699946aa1edf0a91594f5, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: StylizeWoodPlanks4k_roughness
+    second: {fileID: 2800000, guid: b93d71c42ac42c641a94f6d19080ea01, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: cobblestone_floor_03_diffuse_xtm
+    second: {fileID: 2800000, guid: 116a56215f09efe4b88aabfa45142cd8, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: straw-1_roughness
+    second: {fileID: 2800000, guid: f9f8a9cc9e7aff54ca6bda938fa04250, type: 3}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
